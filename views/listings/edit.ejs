@@ -1,0 +1,11 @@
+<% layout("layouts/boilerplate") %>
+
+<div class="row mt-5">
+    <div class="col-md-8 offset-md-2">
+        <h3>Edit Listing</h3>
+        <form method="POST" action="/listings/<%= listing._id %>?_method=PUT" enctype="multipart/form-data" class="needs-validation" novalidate>
+            <%- include("form", { listing }) %>
+            <button type="submit" class="btn btn-dark edit-btn mt-3 mb-5">Update</button>
+        </form>
+    </div>
+</div>

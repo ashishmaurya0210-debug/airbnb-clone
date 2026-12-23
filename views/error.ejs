@@ -1,0 +1,10 @@
+<% layout("layouts/boilerplate") %>
+
+<div class="row mt-5">
+    <div class="col-md-8 offset-md-2">
+        <h1><%= statusCode %></h1>
+        <div class="alert alert-danger" role="alert"><%= message %></div>
+        <%# Going back (rather than linking to the form) keeps what the user typed %>
+        <a href="/" class="btn btn-dark" onclick="if (history.length > 1) { history.back(); return false; }">Go back</a>
+    </div>
+</div>
